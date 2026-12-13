@@ -4137,7 +4137,7 @@ class HaSolarDashboardCard extends HTMLElement {
       <link rel="stylesheet" href="${this._escape(assetUrl("styles/card.css"))}" />
       <style>
         :host {
-          --hud-box-opacity:${this._escape(this.config.hud_box_opacity)};
+        --hud-box-opacity:${this._escape(this.config.hud_box_opacity * 100)}%;
           --hud-box-scale:${this._escape(this.config.hud_box_scale)};
         }
       </style>

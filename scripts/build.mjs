@@ -32,7 +32,7 @@ function escapeTemplateLiteralContent(source) {
 
 function styleTagFromFile(path) {
   const css = escapeTemplateLiteralContent(readText(path).trim());
-  const indented = css.split("\n").map((line) => `        ${line}`).join("\n");
+  const indented = css.split("\n").map((line) => line ? `        ${line}` : "").join("\n");
   return `      <style>\n${indented}\n      </style>`;
 }
 
