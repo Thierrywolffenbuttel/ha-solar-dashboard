@@ -1,5 +1,5 @@
-const HA_SOLAR_DASHBOARD_VERSION = "2.3.13";
-const HA_SOLAR_DASHBOARD_BUILD = "v2.3.13";
+const HA_SOLAR_DASHBOARD_VERSION = "2.3.14";
+const HA_SOLAR_DASHBOARD_BUILD = "v2.3.14";
 globalThis.__HA_SOLAR_DASHBOARD_VERSION__ = HA_SOLAR_DASHBOARD_VERSION;
 globalThis.__HA_SOLAR_DASHBOARD_BUILD__ = HA_SOLAR_DASHBOARD_BUILD;
 (function registerHaSolarDashboardBootstrap() {
@@ -12177,7 +12177,7 @@ const CARD_EDITOR_TYPE = "ha-solar-dashboard-card-editor";
 const CARD_EDITOR_PANEL_TYPE = "ha-solar-dashboard-card-editor-panel";
 const CARD_EDITOR_BUNDLE = "ha-solar-dashboard-editor.js";
 const REPOSITORY_IMAGE_BASE =
-  "https://raw.githubusercontent.com/404GamerNotFound/ha-solar-dashboard/main/images";
+  "https://raw.githubusercontent.com/Thierrywolffenbuttel/ha-solar-dashboard/main/images";
 
 const ENERGY_RANGE_OPTIONS = [
   { key: "live", labelKey: "range.live", label: "Live" },
