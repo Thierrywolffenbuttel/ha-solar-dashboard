@@ -113,6 +113,8 @@ function gridLabel(kind) {
 
 assert.equal(normalizeInverterDisplay("name power temperature"), "details");
 assert.equal(normalizeHouse("single-family-home-landscape"), "single_family_home_landscape");
+assert.equal(HOUSE_VARIANTS.single_family_home.aspectRatio, "3 / 2");
+assert.equal(HOUSE_VARIANTS.single_family_home.visible_boxes.pv_shed_power, false);
 assert.equal(HOUSE_VARIANTS.single_family_home_landscape.aspectRatio, "16 / 9");
 const garageSolarOverlay = garageSolarArraySvg({ activeHouse: "single_family_home", hasCustomImage: false });
 assert.equal((garageSolarOverlay.match(/<polygon /g) || []).length, GARAGE_SOLAR_PANEL_COUNT);
@@ -217,6 +219,13 @@ assert.deepEqual(weatherFiles.slice(0, 6), [
   "demo_winter.png",
 ]);
 assert.deepEqual(weatherFiles.slice(-3), ["demo_day.png", "demo.png", "demo_fallback.png"]);
+
+const defaultNightHailFiles = weatherImageFiles({
+  variant: HOUSE_VARIANTS.single_family_home,
+  isDaylight: false,
+  weatherState: "hail",
+});
+assert.equal(defaultNightHailFiles[0], "single_family_home_hail.png");
 
 const image = variantImage({
   variant: {
