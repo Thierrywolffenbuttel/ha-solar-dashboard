@@ -11928,15 +11928,18 @@ const HOUSE_VARIANTS = {
     folder: "single_family_home",
     file: "single_family_home.png",
     dayFile: "single_family_home_day.png",
-    fallbackFiles: ["single_family_home_legacy.png"],
+    aspectRatio: "3 / 2",
     positions: {
-      pv_roof_power: { left: 64, top: 28 },
+      pv_roof_power: { left: 17, top: 26 },
       pv_shed_power: { left: 14, top: 80 },
-      battery_level: { left: 49, top: 66 },
-      inverter_power: { left: 53, top: 72 },
-      wallbox_power: { left: 23, top: 57 },
-      water_meter: { left: 84, top: 72 },
-      import_export_power: { left: 82, top: 83 },
+      battery_level: { left: 22, top: 75 },
+      inverter_power: { left: 77, top: 53 },
+      wallbox_power: { left: 68, top: 72 },
+      water_meter: { left: 88, top: 71 },
+      import_export_power: { left: 84, top: 90 },
+    },
+    visible_boxes: {
+      pv_shed_power: false,
     },
   },
   single_family_home_landscape: {
@@ -12078,8 +12081,8 @@ const HOUSE_VARIANTS = {
 
 const DEFAULT_IMAGE_OVERLAYS = {
   single_family_home: {
-    smoke: { left: 58, top: 18, width: 9 },
-    heatpump: { left: 82, top: 63, width: 11, orientation: "right" },
+    smoke: { left: 4, top: 6, width: 8 },
+    heatpump: { left: 14, top: 40, width: 10, orientation: "right" },
   },
   single_family_home_landscape: {
     smoke: { left: 51, top: 20, width: 8 },
